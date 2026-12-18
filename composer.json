@@ -1,0 +1,9 @@
+{
+    "name": "north-fork/auto",
+    "description": "North Fork Auto - Talkeetna, Alaska",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.3"
+    }
+}
